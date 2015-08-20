@@ -2,8 +2,8 @@
 
 Some XML features are known to change between releases (XSLT write permission defaults being one!).
 
-PHP: Enable php_xml, php_pdo_sqlite, and php_sqlite3 (deprecated).
-Apache: Enable mod_rewrite
+- PHP: Enable php_xml, php_pdo_sqlite, and php_sqlite3 (deprecated).
+- Apache: Enable mod_rewrite
 
 Test enviroments known to work:
 - Wampserver 2.2
