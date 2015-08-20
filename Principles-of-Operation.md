@@ -1,0 +1,2 @@
+- Describe the swim-lane interactions
+- How this system represents DITA-aware behaviors
