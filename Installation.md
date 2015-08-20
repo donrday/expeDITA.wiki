@@ -100,3 +100,15 @@ These constants let you manage where you want to place independent parts of the 
 ### Define the expeDITA installation (Optional, dev interface)
 
 Constants and global variables represent stateful data in an operating expeDITA system. The `expedita/inc` folder contains file `xpdconfig.php` where many defaults are defined. Intended mainly for helping developers to customize new applications.
+
+### Review the .htaccess file
+
+Ensure that your business security rules are adequately represented in this file. The default version sets up caching for CSS and other theme-specific artifacts and maps all content requests through index.php (front controller model).
+
+### Review the robots.txt file
+
+Standard considerations.
+
+### Install your preferred favicon file(s)
+
+Favicon files are best placed in the root folder of your application. These files are named in your group's _prefs.php file (since the file extensions may be different than standard .ico!). If you support several groups from a common code base, you may put each group's favicon in its group folder and redirect the path by $groupName in the favicon filepath.
