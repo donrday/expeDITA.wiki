@@ -1,0 +1,4 @@
+- RESTful segment pattern
+- Internal variable names for segment values
+- Customizing the router to generate controller calls
+- Customizing controllers (your business logic)
