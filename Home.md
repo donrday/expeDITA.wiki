@@ -1,6 +1,6 @@
 ## Work in progress!
 
-### Installation
+### [Installation](https://github.com/donrday/expeDITA/wiki/Installation)
 
 ### Principles of Operation
 
