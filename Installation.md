@@ -1,4 +1,23 @@
-## Define the server:
+## Prerequisites
+
+Some XML features are known to change between releases (XSLT write permission defaults being one!).
+
+PHP: Enable php_xml, php_pdo_sqlite, and php_sqlite3 (deprecated).
+Apache: Enable mod_rewrite
+
+Test enviroments known to work:
+-Wampserver 2.2
+>Apache Version 2.4.2
+>PHP Version	5.4.3
+
+Production environments known to work:
+- x10Hosting
+>Apache Version	2.4.10
+>PHP Version	5.4.36
+
+(please add your known environments for benefit of others!)
+
+### Define the server (must do!)
 
 These constants represent settings whose values or paths are peculiar to the operating systems or host code under which they are run (the hostname needed for URL construction, or Linux vs Windows paths for example). These sample values define an application running in a Wampserver test enviromment on Windows, for example. All of these values tend to change when moving the package to a live server.
 
@@ -15,7 +34,21 @@ These constants represent settings whose values or paths are peculiar to the ope
     //$xmlcatalogFile = "../../etc/xml/catalog";
     //putenv('XML_CATALOG_FILES='.$xmlcatalogFile);
 
-## Define the application:
+
+### Define production-level behaviors (Must do!)
+
+In file `expedita/runtime.php`, adjust these settings as needed. They are "deep" in the sense that they apply to any application you might run in your production environment.
+
+    // DEEP CONFIG #TIME ZONE: Set per the zone for keying time-based services (cache age, cron jobs, comment timestamps etc.)
+    date_default_timezone_set('UTC'); 
+
+    // DEEP CONFIG #ERRORS: Use TRUE when deploying for production use; use FALSE to allow dev messages to show.
+    define('IN_PRODUCTION', FALSE); 
+
+**For developer consideration:** Should these values be moved out to the `serverconfig.php` file for ease of setting, and to obviate need to edit the core package at all?
+
+
+### Define the application (May need to do; read before dismissing)
 
 These constants let you manage where you want to place independent parts of the full expeDITA package. For example, you may wish to access themes from an off-root location or rename the `Vendor` folder. **For a default installation in the resolved path root (i.e., in either the server root or add-on domains), no changes are necessary.**
 
@@ -62,19 +95,6 @@ These constants let you manage where you want to place independent parts of the 
     $vendorDir = 'Vendor';
 
 
-## Define the expeDITA installation
+### Define the expeDITA installation (Optional, dev interface)
 
 Constants and global variables represent stateful data in an operating expeDITA system. The `expedita/inc` folder contains file `xpdconfig.php` where many defaults are defined. Intended mainly for helping developers to customize new applications.
-
-## Define production-level behaviors
-
-In file `expedita/runtime.php`, adjust these settings as needed. They are "deep" in the sense that they apply to any application you might run in your production environment.
-
-    // DEEP CONFIG #TIME ZONE: Set per the zone for keying time-based services (cache age, cron jobs, comment timestamps etc.)
-    date_default_timezone_set('UTC'); 
-
-    // DEEP CONFIG #ERRORS: Use TRUE when deploying for production use; use FALSE to allow dev messages to show.
-    define('IN_PRODUCTION', FALSE); 
-
-**For developer consideration:** Should these values be moved out to the `serverconfig.php` file for ease of setting, and to obviate need to edit the core package at all?
-
