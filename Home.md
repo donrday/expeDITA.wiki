@@ -13,6 +13,9 @@ Code categories:
 - file upload/download features
 - editors (a plugin category in its own right)
 - api endpoints formalized and documented
+- "version control" (life cycle vs alternate views)
+- storage interface and metadata management
+- SQLite and file system common interfaces
 
 Project categories:
 
