@@ -38,7 +38,7 @@ These constants let you manage where you want to place independent parts of the 
     // When the URL is redirected to bypass the add-on domain name, the issue goes away (no more actual segment to remove).
     define('APP_FOLDERNAME', 'readx.ml');
     // Set the path to the application folder (not including the foldername).
-define('APP_PATH', '');// include '/' if adding a folder name.
+   define('APP_PATH', '');// include '/' if adding a folder name.
     
     // CONFIG #BASE_URL(optional): .domain plus url path we need to pass to all relative addresses (exposed here for custom cases)
     define('BASE_URL',  SERVERNAME.'/'.APP_PATH);
