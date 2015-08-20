@@ -4,11 +4,11 @@
 
 [**Principles of Operation**](https://github.com/donrday/expeDITA/wiki/Principles-of-Operation)
 
-[**Defining new application behaviors (Controller)**]
+[**Defining new application behaviors (Controller)**](https://github.com/donrday/expeDITA/wiki/Defining-new-application-behaviors-(Controller))
 
-**Defining new application views (View)**
+[**Defining new application views (View)**]
 
-**Code categories**
+[**Code categories**]
 
 - core
 - plugins
