@@ -6,12 +6,14 @@ PHP: Enable php_xml, php_pdo_sqlite, and php_sqlite3 (deprecated).
 Apache: Enable mod_rewrite
 
 Test enviroments known to work:
--Wampserver 2.2
+- Wampserver 2.2
+
 >Apache Version 2.4.2
 >PHP Version	5.4.3
 
 Production environments known to work:
 - x10Hosting
+
 >Apache Version	2.4.10
 >PHP Version	5.4.36
 
