@@ -1,4 +1,5 @@
-- RESTful segment pattern
-- Internal variable names for segment values
+- Function driven URLs (as in workflow-based CMSs) vs content driven URLs (as in content hubs like [Hubpages](http://hubpages.com/))
+- Declaring an appropriate RESTful segment pattern
+- Aligning internal variable names for parsed segment values
 - Customizing the router to generate controller calls
 - Customizing controllers (your business logic)
