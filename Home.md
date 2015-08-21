@@ -34,5 +34,6 @@
 - roadmap
 - handling issues and RFEs
 
+[**Issues**](https://github.com/donrday/expeDITA/wiki/Issues)
 
 Wouldn't it be nice if this were all in expeDITA itself?
