@@ -3,14 +3,15 @@
 [**Installation**](https://github.com/donrday/expeDITA/wiki/Installation)
 
 [**Principles of Operation**](https://github.com/donrday/expeDITA/wiki/Principles-of-Operation)
-- [**Auto generation Logic***]()
+- Stack
+- Architecture
+- [**Auto generation logic***](https://github.com/donrday/expeDITA/wiki/Auto-generation-logic)
 
 [**Defining new application behaviors (Controller)**](https://github.com/donrday/expeDITA/wiki/Defining-new-application-behaviors-(Controller))
 
 [**Defining new application views (View)**]
 
 [**Code categories**]
-
 - core
 - plugins
 - themes
