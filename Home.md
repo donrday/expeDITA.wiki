@@ -3,6 +3,7 @@
 [**Installation**](https://github.com/donrday/expeDITA/wiki/Installation)
 
 [**Principles of Operation**](https://github.com/donrday/expeDITA/wiki/Principles-of-Operation)
+- [**Auto generation Logic***]()
 
 [**Defining new application behaviors (Controller)**](https://github.com/donrday/expeDITA/wiki/Defining-new-application-behaviors-(Controller))
 
