@@ -2,7 +2,8 @@ This is an informal issue logging document. Create your own descriptive title us
 
 ---
 
-#### When opening up topicrefs with missing or empty @href, DnD map editor seems to fill the saved content with error message content.
+#### DnD href saves bad value
+When opening up topicrefs with missing or empty @href, DnD map editor seems to fill the saved content with error message content.
 
 #### Image upload
 Need to implement
@@ -10,4 +11,5 @@ Need to implement
 #### Group addressing
 When adding groupName segment to URL, need to define how that affects internal content referencing.
 
-#### Admin overwrite of password data for new persons taking over vacated term role
+#### Case of replaced user
+Need Admin overwrite of password data for new persons assigned to take over a vacated term role
