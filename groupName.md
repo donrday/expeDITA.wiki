@@ -1,0 +1,5 @@
+The allowed values for naming in a `groupName` assignment are, by definition, the field of available folder names in the Content folder. In a wiki-like application, a user would be aware only of their current group context; in a content server application, each folder may represent different categories of freely readable content. Access rules set up the required behaviors for such different applications.
+
+A query provides these group names in a select list option (although other renditions such as radio buttons in a dialog are possible, but these are simply alternate views, an exercise left to the reader). The value may also be passed into the application as a segment of the URL or as a default inferred from a subdomain address.
+
+In most cases, only a __superadmin__ would normally have a reason to have management roles across all the content in an expeDITA installation. In a more distributed wiki-like scenario, each group might have its own administrator whose responsibilities apply only to that group.
