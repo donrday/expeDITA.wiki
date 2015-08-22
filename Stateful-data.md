@@ -10,7 +10,7 @@ These session values are fundamental to the preferred default behavior of expeDI
 
 Other candidates for persistent fetching may include current author, category, login time, search term, indeed any value that represents a user's current workflow focus.
 
-For the defined expeDITA persistent values, you can change it dynamically by passing its name and new value as a parameter query. For example, to switch to a different theme, add this to the end of the URL:
+For each of the defined expeDITA persistent values, you can change it dynamically by passing its name and new value as a parameter query. For example, to switch to a different theme, add this to the end of the URL:
 
     `?themeName=common`
 
@@ -19,3 +19,8 @@ or
     `?themeName=sbadmin2`
 
 to get back to the default exeDITA demo style.
+
+Allowed values will be documented under topics by those key names.
+- [themeName](https://github.com/donrday/expeDITA/wiki/themeName)
+- groupName
+- editorName
