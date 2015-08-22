@@ -1,0 +1,5 @@
+The expeDITA platform's theme implementation is NOT an engine in that it simply extends the normal PHP behavior of a template-aware environment. Before a page is rendered, all content for the page is already prepared in variables or by function call. When the final template is loaded as program content, it simply references these values into predefined rendering points. 
+
+**Note:** In this sense, any __pre-template__ value is implicitly available for fetching by API request instead, in which case the calling app provides the final rendition for whatever its does with that content.
+
+The allowed values for naming in a `themeName` assignment are, by definition, the field of available folder names in the Themes folder. A query provides these names in a select list option (although other renditions such as radio buttons in a dialog are possible, but these are simply alternate views, an exercise left to the reader).
