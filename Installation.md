@@ -1,10 +1,5 @@
 ## Prerequisites
 
-Some XML features are known to change between releases (XSLT write permission defaults being one!).
-
-- PHP: Enable extensions: php_xsl, php_pdo_sqlite, and php_sqlite3 (deprecated).
-- Apache: Enable module: mod_rewrite in file bin/apache/apache2.4.x/conf/http.conf
-
 Test environments known to work:
 - Wampserver 2.2: Apache 2.4.2, PHP 5.4.3)
 - Wampserver 2.5: Apache 2.4.9, PHP 5.5.12
@@ -14,7 +9,16 @@ Production environments known to work:
 
 (please add your known environments for benefit of others!)
 
-Note: on Windows, Skype normally has port 80 reserved for alternate use. In this case, Wampserver will typically hang in the red or orange phase of its startup due to conflicts on port 80. The workaround in Skype is to open to Tools > Options > Advanced > Connections and uncheck "Use port 80 and 443 for additional incoming connections".
+Turn on features required by the expeDITA core framework:
+
+- PHP: Enable extensions: php_xsl, php_pdo_sqlite, and php_sqlite3 (deprecated).
+- Apache: Enable module: mod_rewrite in file bin/apache/apache2.4.x/conf/http.conf
+
+Notes: 
+
+1. Some XML features in PHP are known to change between releases (XSLT write permission defaults to off since PHP 5.4.3 for example). When moving to any PHP levels above those tested above, full testing of XML/XSL features is always recommended.
+
+2. In Windows, Skype normally has port 80 reserved for alternate use. In this case, Wampserver will typically hang in the red or orange phase of its startup due to conflicts on port 80. The workaround in Skype is to open to Tools > Options > Advanced > Connections and uncheck "Use port 80 and 443 for additional incoming connections".
 
 ### Define the server (must do!)
 
