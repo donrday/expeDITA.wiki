@@ -24,7 +24,7 @@ Notes:
 
 ### Install and configure the DTDs (must do!)
 
-Copy the ditadtds.zip file to server and unzip in desired folder. Move folder 'DITA-OT' its location (best as "../../etc/xml/catalog"). Adjust the server config file as needed to make the paths equivalent.
+Upload the ditadtd.zip file to the hosting server and unzip/uncompress it in a staging folder. Move the inner folder 'DITADTD' to its intended location, and (normally) place the catalog file at "../../etc/xml/catalog" (relative to the server root). Adjust the server config file as needed to make the paths equivalent.
 
 ### Define the server (must do!)
 
