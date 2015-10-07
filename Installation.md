@@ -14,7 +14,9 @@ Production environments known to work:
 
 (please add your known environments for benefit of others!)
 
-Note: on Windows, Skype normally has port 80 reserved for alternate use. Wampserver will typically hang in the red or orange phase of its startup due to conflicts on port 80. The workaround in Skype is to open to Tools > Options > Advanced > Connections and uncheck "Use port 80 and 443 for additional incoming connections".
+Note: on Windows, Skype normally has port 80 reserved for alternate use. In this case, Wampserver will typically hang in the red or orange phase of its startup due to conflicts on port 80. The workaround in Skype is to open to Tools > Options > Advanced > Connections and uncheck "Use port 80 and 443 for additional incoming connections".
+
+For Wampserver, open http.conf and find the mod_rewrite line and make sure it is uncommented (no # in column 1).
 
 ### Define the server (must do!)
 
