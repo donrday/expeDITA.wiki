@@ -20,6 +20,8 @@ Notes:
 
 2. In Windows, Skype normally has port 80 reserved for alternate use. In this case, Wampserver will typically hang in the red or orange phase of its startup due to conflicts on port 80. The workaround in Skype is to open to Tools > Options > Advanced > Connections and uncheck "Use port 80 and 443 for additional incoming connections".
 
+3. Always restart the Wampserver services after any PHP or Apache configuration change. That is all.
+
 ### Define the server (must do!)
 
 These constants represent settings whose values or paths are peculiar to the operating systems or host code under which they are run (the hostname needed for URL construction, or Linux vs Windows paths for example). These sample values define an application running in a Wampserver test enviromment on Windows, for example. All of these values tend to change when moving the package to a live server.
