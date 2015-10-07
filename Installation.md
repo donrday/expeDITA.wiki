@@ -2,7 +2,7 @@
 
 Some XML features are known to change between releases (XSLT write permission defaults being one!).
 
-- PHP: Enable extensions: php_xml, php_pdo_sqlite, and php_sqlite3 (deprecated).
+- PHP: Enable extensions: php_xsl, php_pdo_sqlite, and php_sqlite3 (deprecated).
 - Apache: Enable module: mod_rewrite in file bin/apache/apache2.4.x/conf/http.conf
 
 Test environments known to work:
