@@ -5,19 +5,16 @@ Some XML features are known to change between releases (XSLT write permission de
 - PHP: Enable php_xml, php_pdo_sqlite, and php_sqlite3 (deprecated).
 - Apache: Enable mod_rewrite
 
-Test enviroments known to work:
-- Wampserver 2.2
-
->Apache Version 2.4.2
->PHP Version	5.4.3
+Test environments known to work:
+- Wampserver 2.2: Apache 2.4.2, PHP 5.4.3)
+- Wampserver 2.5: Apache 2.4.9, PHP 5.5.12
 
 Production environments known to work:
-- x10Hosting
-
->Apache Version	2.4.10
->PHP Version	5.4.36
+- x10Hosting: Apache 2.4.10, PHP 5.4.36
 
 (please add your known environments for benefit of others!)
+
+Note: on Windows, Skype normally has port 80 reserved for alternate use. Wampserver will typically hang in the red or orange phase of its startup due to conflicts on port 80. The workaround in Skype is to open to Tools > Options > Advanced > Connections and uncheck "Use port 80 and 443 for additional incoming connections".
 
 ### Define the server (must do!)
 
