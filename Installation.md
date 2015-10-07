@@ -22,6 +22,10 @@ Notes:
 
 3. Always restart the Wampserver services after any PHP or Apache configuration change. That is all.
 
+### Install and configure the DTDs (must do!)
+
+Copy the ditadtds.zip file to server and unzip in desired folder. Move folder 'DITA-OT' its location (best as "../../etc/xml/catalog"). Adjust the server config file as needed to make the paths equivalent.
+
 ### Define the server (must do!)
 
 These constants represent settings whose values or paths are peculiar to the operating systems or host code under which they are run (the hostname needed for URL construction, or Linux vs Windows paths for example). These sample values define an application running in a Wampserver test enviromment on Windows, for example. All of these values tend to change when moving the package to a live server.
