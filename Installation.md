@@ -1,13 +1,12 @@
 ## Prerequisites
 
+To mimic use of SQL foreign keys in cross-table unions, file-based operations require PHP's array_column feature, which pre-reqs a dependency on PHP 5.5 as the base level. Simple file browser applications may fall back to PHP 4, but the CMS-like options linking users to files will require PHP 5.
+
 Test environments known to work:
-- Wampserver 2.2: Apache 2.4.2, PHP 5.4.3)
 - Wampserver 2.5: Apache 2.4.9, PHP 5.5.12
 
 Production environments known to work:
-- x10Hosting: Apache 2.4.10, PHP 5.4.36
-
-(please add your known environments for benefit of others!)
+- x10Hosting: Apache 2.4.10, PHP 5.5
 
 Turn on features required by the expeDITA core framework:
 
@@ -27,6 +26,10 @@ Notes:
 Upload the ditadtd.zip file to the hosting server and unzip/uncompress it in a staging folder. Move the inner folder 'DITADTD' to its intended location, and (normally) place the catalog file at "../../etc/xml/catalog" (relative to the server root). Adjust the server config file as needed to make the paths equivalent.
 
 ### Define the server (must do!)
+
+[This is an awful procedure, but it can be automated. Documenting the ugly bits for now to make that process easier when someone gets time to work on it.]
+
+Edit autoconfig to enable the two initial echo lines, save, and run it (hostname/autoconfig.php). This will report the name to give your config file. Restore the removed comments, then copy a config file, using your config information to rename it.
 
 These constants represent settings whose values or paths are peculiar to the operating systems or host code under which they are run (the hostname needed for URL construction, or Linux vs Windows paths for example). These sample values define an application running in a Wampserver test enviromment on Windows, for example. All of these values tend to change when moving the package to a live server.
 
