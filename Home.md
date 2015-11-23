@@ -1,6 +1,6 @@
 ## Work in progress!
 
-22 November 2015: Note that this documentation has been ported to DITA for subsequent management under its own wiki. Content updating at this site is now frozen in readiness for this switch. That announcement will be made here, likely before the end of November 2015. -- Don
+22 November 2015: Note that this documentation has been ported to DITA for subsequent management under its own wiki (expeDITA based, wouldn't you know?). Content updating at this site is now frozen in readiness for this switch. That announcement will be made here, likely before the end of November 2015. -- Don
 
 [**Installation**](https://github.com/donrday/expeDITA/wiki/Installation)
 
