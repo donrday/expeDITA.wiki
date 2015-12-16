@@ -1,3 +1,5 @@
+New location for this page: [Auto generation logic](http://expedita.info/help/topic/xpd-autogen-logic)
+
 One way that expeDITA services work to simplify user experience is to "do the right thing" with incomplete content structures. Many times, this approach actually feels intuitive and speeds up the workflow.
 
 For example:
